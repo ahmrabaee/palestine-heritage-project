@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import Map from './components/Map';
 import Timeline from './components/Timeline';
 import Culture from './components/Culture';
+import OliveTrees from './components/OliveTrees';
 
 function App() {
   return (
@@ -30,6 +31,8 @@ function App() {
       <Timeline />
 
       <Culture />
+
+      <OliveTrees />
     </div>
   );
 }
