@@ -20,6 +20,11 @@ const cities = [
   { name: 'Jenin', lat: 32.4610, lng: 35.3000, description: 'Freedom Theatre' },
   { name: 'Tulkarm', lat: 32.3087, lng: 35.0286, description: 'Agricultural center' },
   { name: 'Qalqilya', lat: 32.1928, lng: 34.9706, description: 'Olive oil production' },
+  { name: 'Gaza City', lat: 31.5017, lng: 34.4668, description: 'Largest city in Gaza, population ~590k, landmarks: Great Mosque of Gaza' },
+  { name: 'Khan Yunis', lat: 31.3464, lng: 34.3030, description: 'Agricultural hub, population ~200k' },
+  { name: 'Rafah', lat: 31.2870, lng: 34.2446, description: 'Border crossing, population ~170k' },
+  { name: 'Jabalia', lat: 31.5250, lng: 34.4833, description: 'Refugee camp, population ~120k' },
+  { name: 'Beit Hanoun', lat: 31.5481, lng: 34.5358, description: 'Northern border, population ~50k' },
 ];
 
 const Map = () => {
