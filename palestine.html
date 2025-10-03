@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palestine Heritage Project Assignment</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.6.1/mermaid.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d3748 100%);
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 100vh;
+            gap: 2rem;
+            padding: 1rem;
+        }
+        
+        .git-workflow {
+            background: linear-gradient(145deg, #2d3748, #1a202c);
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            border: 2px solid #4a5568;
+        }
+        
+        .assignment-details {
+            background: linear-gradient(145deg, #1a202c, #2d3748);
+            border-radius: 15px;
+            padding: 2rem;
+            overflow-y: auto;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            border: 2px solid #4a5568;
+            max-height: 100vh;
+        }
+        
+        .title {
+            text-align: center;
+            margin-bottom: 2rem;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        
+        .section {
+            margin-bottom: 2rem;
+            background: rgba(255,255,255,0.05);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #4ecdc4;
+        }
+        
+        .section h3 {
+            color: #4ecdc4;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .tech-item {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            transition: transform 0.3s ease;
+        }
+        
+        .tech-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-list {
+            list-style: none;
+            margin: 1rem 0;
+        }
+        
+        .feature-list li {
+            background: rgba(78, 205, 196, 0.1);
+            margin: 0.5rem 0;
+            padding: 0.8rem;
+            border-radius: 6px;
+            border-left: 3px solid #4ecdc4;
+        }
+        
+        .code-block {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 6px;
+            padding: 1rem;
+            margin: 1rem 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        
+        .palestine-colors {
+            display: flex;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        
+        .color-box {
+            width: 60px;
+            height: 40px;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 0.8rem;
+        }
+        
+        .red { background: #CE1126; }
+        .white { background: #FFFFFF; color: #000; }
+        .black { background: #000000; }
+        .green { background: #007A3D; }
+        
+        .mermaid {
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 1rem;
+        }
+        
+        @media (max-width: 1024px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            
+            .git-workflow {
+                order: 2;
+            }
+            
+            .assignment-details {
+                order: 1;
+                max-height: 50vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Git Workflow Visualization -->
+        <div class="git-workflow">
+            <h2 class="title">🇵🇸 Git Workflow Visualization</h2>
+            <div class="mermaid">
+                gitGraph
+                    commit id: "Initial Setup
+                    📁 Project structure
+                    🐍 Flask + React + Tailwind
+                    🌍 Hello World test
+                    ✅ Environment working"
+                    
+                    commit id: "Main Page + History
+                    🗺️ Palestine map with cities
+                    📜 Historical timeline
+                    🎨 Palestinian flag colors
+                    🏛️ Cultural heritage content"
+                    
+                    branch gaza
+                    commit id: "Gaza Strip Features
+                    📍 Gaza map with 5 cities
+                    🏙️ Gaza City, Khan Yunis, Rafah
+                    🏕️ Jabalia, Beit Hanoun
+                    📊 Population + landmarks data"
+                    
+                    checkout main
+                    commit id: "Palestine Name Origin
+                    📝 Etymology: Peleset → Filasṭīn
+                    🔤 5 languages evolution
+                    🌍 Historical linguistics
+                    ➕ New main page section"
+                    
+                    merge gaza
+                    commit id: "Final Integration
+                    🔀 Merge Gaza features
+                    🧪 Unit tests added
+                    📋 Vibe Coding compliance
+                    🚀 Complete application"
+            </div>
+        </div>
+
+        <!-- Assignment Details -->
+        <div class="assignment-details">
+            <h1 class="title">Palestine Heritage Project Assignment 🇵🇸</h1>
+            
+            <div class="section">
+                <h3>🎯 Project Overview</h3>
+                <p>Build a comprehensive web application showcasing Palestine's rich history, geography, and cultural heritage using modern web technologies and following Vibe Coding principles from the GitHub handbook.</p>
+                
+                <div class="palestine-colors">
+                    <div class="color-box red">Red</div>
+                    <div class="color-box white">White</div>
+                    <div class="color-box black">Black</div>
+                    <div class="color-box green">Green</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>🛠️ Technology Stack</h3>
+                <div class="tech-stack">
+                    <div class="tech-item">🐍 Flask</div>
+                    <div class="tech-item">🗃️ SQLite</div>
+                    <div class="tech-item">⚛️ React</div>
+                    <div class="tech-item">🎨 Tailwind</div>
+                    <div class="tech-item">🌿 Git</div>
+                    <div class="tech-item">🧪 Testing</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>📋 Commit Details</h3>
+                
+                <div class="code-block">
+<strong>Commit 1: Initial Setup</strong>
+• Create project structure (backend/, frontend/, tests/)
+• Set up Python virtual environment
+• Install Flask, Flask-CORS, SQLite3
+• Install React with Tailwind CSS
+• Create basic Flask app with "Hello Palestine!" 
+• Verify all installations work without issues
+                </div>
+
+                <div class="code-block">
+<strong>Commit 2: Main Page + History</strong>
+• Interactive Palestine map with major cities
+• Palestinian flag color scheme (Red, White, Black, Green)
+• Historical timeline: Ancient → Islamic → Modern
+• Cultural heritage: Cuisine, Music, Traditional dress
+• Responsive design with smooth animations
+                </div>
+
+                <div class="code-block">
+<strong>Commit 3: Gaza Branch Features</strong>
+• Create "gaza" branch
+• Interactive Gaza Strip map
+• 5 Cities with details:
+  - Gaza City (590k population)
+  - Khan Yunis (Agricultural hub)
+  - Rafah (Border crossing)
+  - Jabalia (Refugee camp)
+  - Beit Hanoun (Northern border)
+                </div>
+
+                <div class="code-block">
+<strong>Commit 4: Palestine & Olive Trees</strong>
+• Sacred connection between Palestine & olive trees
+• Ancient olive groves (some trees 1000+ years old)
+• Cultural significance: Symbol of peace & resilience
+• Olive harvest traditions and family ceremonies
+• Economic importance: 45% of agricultural land
+• Interactive olive tree map showing ancient groves
+                </div>
+
+                <div class="code-block">
+<strong>Commit 5: Final Integration</strong>
+• Merge gaza branch into main
+• Apply Vibe Coding principles:
+  - Clean code structure
+  - Meaningful variable names
+  - Proper documentation
+• Final UI polish and responsive design
+• Project ready for presentation
+                </div>
+            </div>
+
+            <div class="section">
+                <h3>🎨 Creative Features</h3>
+                <ul class="feature-list">
+                    <li>🗺️ <strong>Interactive Maps</strong>: Click and hover effects on cities</li>
+                    <li>🎭 <strong>Cultural Elements</strong>: Traditional music, food, and art</li>
+                    <li>📜 <strong>Historical Timeline</strong>: From Canaanites to modern day</li>
+                    <li>🌟 <strong>Animations</strong>: Smooth transitions and micro-interactions</li>
+                    <li>📱 <strong>Responsive Design</strong>: Works on all device sizes</li>
+                    <li>🎯 <strong>Educational Value</strong>: Learn about Palestinian heritage</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>📚 Vibe Coding Principles</h3>
+                <p>Follow guidelines from: <code>https://github.com/saebswaity/Vibe-Coding-HandBook/blob/main/handbook.md</code></p>
+                <ul class="feature-list">
+                    <li>🏗️ <strong>Clean Architecture</strong>: Organized code structure</li>
+                    <li>📝 <strong>Documentation</strong>: Clear comments and README</li>
+                    <li>🔄 <strong>Git Best Practices</strong>: Meaningful commit messages</li>
+                    <li>♻️ <strong>DRY Principle</strong>: Don't Repeat Yourself</li>
+                    <li>🎯 <strong>Single Responsibility</strong>: Each function has one purpose</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h3>✅ Final Deliverables</h3>
+                <ul class="feature-list">
+                    <li>📁 Complete Git repository with 5 commits</li>
+                    <li>🌐 Working web application (Flask + React)</li>
+                    <li>📖 Documentation (README + setup guide)</li>
+                    <li>🎥 Demo showcasing Palestinian heritage features</li>
+                    <li>🎨 Beautiful UI with Palestinian cultural elements</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        mermaid.initialize({ 
+            startOnLoad: true,
+            theme: 'dark',
+            gitGraph: {
+                theme: 'dark',
+                themeVariables: {
+                    primaryColor: '#4ecdc4',
+                    primaryTextColor: '#ffffff',
+                    primaryBorderColor: '#667eea',
+                    lineColor: '#4ecdc4',
+                    commitLabelFontSize: '10px',
+                    commitLabelBackground: '#1a202c',
+                    commitLabelColor: '#ffffff'
+                }
+            }
+        });
+    </script>
+</body>
+</html>
